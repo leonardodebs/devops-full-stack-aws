@@ -136,12 +136,13 @@ make lint           # Executa verificações de qualidade de código
 ## Estrutura do Projeto
 
 ```
-devops-fullstack-aws/
+devops-full-stack-aws/
 ├── .github/workflows/   # Pipelines CI/CD (3 arquivos YAML)
 ├── app/                 # Código da aplicação FastAPI
 │   ├── main.py          # Endpoints da API
 │   ├── requirements.txt # Dependências Python
 │   └── tests/           # Testes unitários
+├── src/                 # Frontend React + Vite
 ├── docker/              # Configurações do Docker
 │   ├── docker-compose.yml
 │   ├── prometheus.yml
@@ -149,7 +150,6 @@ devops-fullstack-aws/
 ├── terraform/           # Infraestrutura como Código
 │   ├── modules/         # Módulos Terraform reutilizáveis
 │   └── environments/    # Configurações específicas de ambiente (dev)
-├── monitoring/          # Dashboards e configurações de monitoramento
 ├── scripts/             # Scripts utilitários (setup, destroy)
 ├── docs/                # Documentação de arquitetura e runbooks
 ├── .env.example         # Template de variáveis de ambiente
