@@ -93,8 +93,8 @@ Antes de começar, certifique-se de ter instalado:
 ### 1. Clone o Repositório
 
 ```bash
-git clone https://github.com/seuusuario/devops-fullstack-aws.git
-cd devops-fullstack-aws
+git clone https://github.com/leonardodebs/devops-full-stack-aws.git
+cd devops-full-stack-aws
 ```
 
 ### 2. Configure o Ambiente
